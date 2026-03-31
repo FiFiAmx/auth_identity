@@ -1,0 +1,15 @@
+export 'src/adapters/apple_auth_adapter.dart';
+export 'src/adapters/callback_email_auth_adapter.dart';
+export 'src/adapters/callback_guest_auth_adapter.dart';
+export 'src/adapters/email_auth_adapter.dart';
+export 'src/adapters/google_auth_adapter.dart';
+export 'src/adapters/guest_auth_adapter.dart';
+export 'src/adapters/apple_sign_in_auth_adapter.dart';
+export 'src/adapters/google_sign_in_auth_adapter.dart';
+export 'src/auth_identity_client.dart';
+export 'src/models/auth_credential.dart';
+export 'src/models/auth_event.dart';
+export 'src/models/auth_event_type.dart';
+export 'src/models/auth_exception.dart';
+export 'src/models/auth_provider_type.dart';
+export 'src/models/email_auth_requests.dart';
