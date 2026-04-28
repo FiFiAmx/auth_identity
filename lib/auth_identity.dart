@@ -1,6 +1,7 @@
 export 'src/adapters/apple_auth_adapter.dart';
 export 'src/adapters/callback_email_auth_adapter.dart';
 export 'src/adapters/callback_guest_auth_adapter.dart';
+export 'src/adapters/device_id_guest_auth_adapter.dart';
 export 'src/adapters/email_auth_adapter.dart';
 export 'src/adapters/google_auth_adapter.dart';
 export 'src/adapters/guest_auth_adapter.dart';

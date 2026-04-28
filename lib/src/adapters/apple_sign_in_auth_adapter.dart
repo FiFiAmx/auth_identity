@@ -45,6 +45,12 @@ class AppleSignInAuthAdapter implements AppleAuthAdapter {
           appleCredential.givenName,
           appleCredential.familyName,
         ),
+        rawData: <String, dynamic>{
+          if (appleCredential.givenName != null)
+            'given_name': appleCredential.givenName!,
+          if (appleCredential.familyName != null)
+            'family_name': appleCredential.familyName!,
+        },
       );
     } on SignInWithAppleAuthorizationException catch (error) {
       throw AuthException(

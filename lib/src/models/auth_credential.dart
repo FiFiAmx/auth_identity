@@ -9,6 +9,7 @@ class AuthCredential {
     this.userId,
     this.email,
     this.displayName,
+    this.avatarUrl,
     this.rawData = const <String, dynamic>{},
   });
 
@@ -19,5 +20,6 @@ class AuthCredential {
   final String? userId;
   final String? email;
   final String? displayName;
+  final String? avatarUrl;
   final Map<String, dynamic> rawData;
 }

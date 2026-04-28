@@ -51,6 +51,10 @@ class GoogleSignInAuthAdapter implements GoogleAuthAdapter {
         userId: account.id,
         email: account.email,
         displayName: account.displayName,
+        avatarUrl: account.photoUrl,
+        rawData: <String, dynamic>{
+          if (account.photoUrl != null) 'avatar_url': account.photoUrl,
+        },
       );
     } on GoogleSignInException catch (error) {
       throw AuthException(
