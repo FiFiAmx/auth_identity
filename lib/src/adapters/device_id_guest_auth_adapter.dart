@@ -5,7 +5,7 @@ import 'guest_auth_adapter.dart';
 
 /// 基于设备唯一标识的游客登录适配器。
 class DeviceIdGuestAuthAdapter implements GuestAuthAdapter {
-  DeviceIdGuestAuthAdapter({this.displayName = 'Guest'});
+  DeviceIdGuestAuthAdapter({this.displayName = ''});
 
   final String displayName;
 
